@@ -1,0 +1,118 @@
+product_id,product_name,category_id,unit_price,stock_quantity
+1,Desk Organizer,10,57.37,205
+2,Power Bank,1,190.91,81
+3,Webcam,1,108.54,142
+4,Yoga Mat - Model 2,5,136.56,136
+5,Webcam - Model 3,1,192.06,52
+6,Puzzle Set,7,96.49,460
+7,Self-Help Guide - Model 2,4,39.21,381
+8,Wireless Earbuds - Model 3,1,39.19,52
+9,Board Game,7,190.04,353
+10,Remote Control Car,7,10.15,283
+11,Ballpoint Pens,10,45.75,248
+12,Stapler - Model 2,10,239.54,401
+13,Seat Cover,9,114.91,216
+14,Running Shoes,2,221.94,185
+15,Notebook Pack - Model 3,10,8.62,47
+16,Wireless Earbuds - Model 2,1,72.38,114
+17,Seat Cover - Model 3,9,66.2,472
+18,Cookbook,4,148.22,459
+19,Protein Bars,8,166.45,181
+20,Formal Shirt,2,217.29,194
+21,Cookbook - Model 3,4,58.73,70
+22,Self-Help Guide,4,117.42,135
+23,Water Bottle - Model 2,5,228.59,445
+24,Children's Storybook - Model 2,4,235.9,348
+25,Laptop Stand - Model 2,1,59.01,301
+26,Olive Oil,8,146.17,124
+27,Cookbook - Model 2,4,147.97,185
+28,Cotton T-Shirt - Model 2,2,15.65,235
+29,Self-Help Guide - Model 3,4,142.54,134
+30,Bluetooth Speaker,1,186.46,279
+31,Fiction Novel - Model 3,4,101.93,468
+32,Car Vacuum,9,113.57,441
+33,Biography - Model 2,4,16.54,56
+34,Car Phone Mount - Model 2,9,183.62,344
+35,Children's Storybook,4,242.91,440
+36,Yoga Mat,5,33.07,453
+37,Cutlery Set,3,172.73,431
+38,Car Phone Mount,9,105.72,442
+39,Face Moisturizer,6,230.03,306
+40,Desk Organizer - Model 2,10,226.1,84
+41,Textbook - Model 2,4,99.27,305
+42,Non-Stick Pan,3,56.33,136
+43,Building Blocks - Model 3,7,241.27,475
+44,Denim Jacket,2,35.58,472
+45,Sticky Notes - Model 2,10,69.97,401
+46,Stapler,10,74.89,356
+47,Building Blocks - Model 2,7,218.75,216
+48,Running Shoes - Model 2,2,146.45,360
+49,Organic Coffee,8,61.09,463
+50,Board Game - Model 2,7,54.28,159
+51,Air Fryer - Model 3,3,64.98,236
+52,Webcam - Model 2,1,43.09,490
+53,Blender - Model 2,3,161.8,285
+54,Camping Tent,5,5.8,369
+55,Tire Inflator - Model 2,9,19.85,372
+56,Storage Containers,3,61.12,16
+57,Fiction Novel,4,219.71,161
+58,Non-Stick Pan - Model 2,3,176.95,349
+59,Wireless Earbuds,1,32.28,379
+60,Bluetooth Speaker - Model 2,1,26.3,216
+61,Sticky Notes,10,5.53,199
+62,Biography,4,125.91,386
+63,Dumbbell Set,5,76.91,80
+64,Face Moisturizer - Model 3,6,32.41,185
+65,Yoga Mat - Model 3,5,193.31,174
+66,LED Desk Lamp - Model 2,3,56.69,482
+67,Cotton T-Shirt,2,152.91,413
+68,Biography - Model 3,4,42.45,81
+69,Hair Dryer,6,36.46,243
+70,Action Figure,7,22.39,323
+71,Electric Razor,6,25.99,248
+72,Yoga Pants,2,116.09,427
+73,Blender,3,71.14,473
+74,Dash Cam,9,65.92,97
+75,Cycling Helmet - Model 2,5,42.45,390
+76,Puzzle Set - Model 2,7,131.81,61
+77,Board Game - Model 3,7,102.75,343
+78,Textbook - Model 3,4,249.05,270
+79,Almonds 500g - Model 3,8,37.42,478
+80,Bluetooth Speaker - Model 3,1,12.79,47
+81,Green Tea Pack,8,215.61,36
+82,Tire Inflator,9,246.12,50
+83,Air Fryer - Model 2,3,46.93,373
+84,Shampoo - Model 2,6,220.11,484
+85,Mechanical Keyboard,1,98.08,183
+86,Textbook,4,108.43,32
+87,Air Fryer,3,22.49,325
+88,Remote Control Car - Model 2,7,61.38,112
+89,Almonds 500g,8,63.31,342
+90,Building Blocks,7,45.46,270
+91,Laptop Stand,1,176.82,214
+92,Running Shoes - Model 3,2,22.04,338
+93,Laptop Stand - Model 3,1,73.16,445
+94,Cycling Helmet,5,129.38,101
+95,Tire Inflator - Model 3,9,88.13,441
+96,Denim Jacket - Model 3,2,76.83,321
+97,Cycling Helmet - Model 3,5,44.58,488
+98,Water Bottle - Model 3,5,158.2,430
+99,Camping Tent - Model 2,5,219.58,134
+100,Notebook Pack,10,28.99,333
+101,Smartwatch,1,62.0,308
+102,Seat Cover - Model 2,9,49.95,236
+103,Fiction Novel - Model 2,4,57.09,255
+104,Olive Oil - Model 3,8,104.73,48
+105,Notebook Pack - Model 2,10,249.82,428
+106,Face Moisturizer - Model 2,6,84.42,9
+107,Olive Oil - Model 2,8,197.23,413
+108,Perfume,6,244.61,272
+109,USB-C Cable,1,142.51,366
+110,Yoga Pants - Model 2,2,94.38,189
+111,LED Desk Lamp,3,103.29,33
+112,Wool Sweater,2,194.4,40
+113,Denim Jacket - Model 2,2,97.74,282
+114,Water Bottle,5,191.68,259
+115,Almonds 500g - Model 2,8,123.93,276
+116,Puzzle Set - Model 3,7,65.74,32
+117,Shampoo,6,63.67,123
