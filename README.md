@@ -1,4 +1,4 @@
-# E-Commerce Order Management & Analytics (PostgreSQL)
+# E-Commerce SQL Analytics (PostgreSQL)
 
 A fully relational e-commerce database built from scratch in PostgreSQL, covering schema design, indexing, advanced querying, views, stored functions, triggers, and transaction control. Built to demonstrate end-to-end SQL Developer skills, not just querying an existing dataset.
 
